@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://t.me/Speshni0k"><img src="https://img.shields.io/badge/Telegram-@Speshni0k-facc15?style=for-the-badge&logo=telegram&logoColor=0a0a0a&labelColor=facc15&color=0a0a0a" alt="Telegram @Speshni0k" /></a>
-  <a href="mailto:speshni0k@gmail.com"><img src="https://img.shields.io/badge/Email-speshni0k@gmail.com-facc15?style=for-the-badge&logo=gmail&logoColor=0a0a0a&labelColor=facc15&color=0a0a0a" alt="Email speshni0k@gmail.com" /></a>
+  <a href="mailto:speshni0kwork@gmail.com"><img src="https://img.shields.io/badge/Email-speshni0kwork@gmail.com-facc15?style=for-the-badge&logo=gmail&logoColor=0a0a0a&labelColor=facc15&color=0a0a0a" alt="Email speshni0kwork@gmail.com" /></a>
 </p>
 
 <p align="center">
