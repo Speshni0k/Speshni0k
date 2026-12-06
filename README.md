@@ -1,6 +1,11 @@
 <img src="assets/banner.svg" width="100%" alt="Speshni0k — Full-stack developer, C# / ASP.NET Core" />
 
 <p align="center">
+  <a href="https://t.me/Speshni0k"><img src="https://img.shields.io/badge/Telegram-@Speshni0k-facc15?style=for-the-badge&logo=telegram&logoColor=0a0a0a&labelColor=facc15&color=0a0a0a" alt="Telegram @Speshni0k" /></a>
+  <a href="mailto:speshni0k@gmail.com"><img src="https://img.shields.io/badge/Email-speshni0k@gmail.com-facc15?style=for-the-badge&logo=gmail&logoColor=0a0a0a&labelColor=facc15&color=0a0a0a" alt="Email speshni0k@gmail.com" /></a>
+</p>
+
+<p align="center">
   <a href="https://fridge-chef-su9l.onrender.com"><img src="https://img.shields.io/badge/Fridge_Chef-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=facc15" alt="Fridge Chef" /></a>
   <a href="https://speshni0k.github.io/Cosmic-Birthday/"><img src="https://img.shields.io/badge/Cosmic_Birthday-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=facc15" alt="Cosmic Birthday" /></a>
   <a href="https://escape-room-1lzd.onrender.com"><img src="https://img.shields.io/badge/Escape_Room-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=facc15" alt="Escape Room" /></a>
