@@ -115,10 +115,3 @@ Software Development, diploma — [IT-Step Academy](https://itstep.org)
     </td>
   </tr>
 </table>
-
-## GitHub activity
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Speshni0k&show_icons=true&count_private=true&border_radius=12&bg_color=0a0a0a&border_color=262626&title_color=facc15&text_color=d4d4d4&icon_color=facc15&hide=issues" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Speshni0k&layout=compact&langs_count=8&border_radius=12&bg_color=0a0a0a&border_color=262626&title_color=facc15&text_color=d4d4d4" alt="Top languages" />
-</p>
