@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://t.me/Speshni0k"><img src="https://img.shields.io/badge/Telegram-@Speshni0k-facc15?style=for-the-badge&logo=telegram&logoColor=0a0a0a&labelColor=facc15&color=0a0a0a" alt="Telegram @Speshni0k" /></a>
-  <a href="mailto:speshni0kwork@gmail.com"><img src="https://img.shields.io/badge/Email-speshni0kwork@gmail.com-facc15?style=for-the-badge&logo=gmail&logoColor=0a0a0a&labelColor=facc15&color=0a0a0a" alt="Email speshni0kwork@gmail.com" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;to=speshni0kwork@gmail.com"><img src="https://img.shields.io/badge/Email-speshni0kwork@gmail.com-facc15?style=for-the-badge&logo=gmail&logoColor=0a0a0a&labelColor=facc15&color=0a0a0a" alt="Email speshni0kwork@gmail.com" /></a>
 </p>
 
 <p align="center">
@@ -80,7 +80,7 @@ Software Development, diploma — [IT-Step Academy](https://itstep.org)
       <a href="https://fridge-chef-su9l.onrender.com"><img src="assets/fridge-chef.png" alt="Fridge Chef home page" /></a>
     </td>
     <td valign="top">
-      <h3><a href="https://github.com/Speshni0k/Fridge-Chef">🍳 Fridge Chef</a></h3>
+      <h3><a href="https://github.com/Speshni0k/Fridge-Chef">Fridge Chef</a></h3>
       <p>Type the foods you have and Gemini writes up to three recipes that fit your time and the number of people at the table, with amounts and short steps.</p>
       <p><sub><code>.NET 10</code> <code>ASP.NET Core MVC</code> <code>PostgreSQL</code> <code>Supabase</code> <code>Gemini</code></sub></p>
       <p><a href="https://fridge-chef-su9l.onrender.com"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Speshni0k/Fridge-Chef">Source</a></p>
@@ -91,7 +91,7 @@ Software Development, diploma — [IT-Step Academy](https://itstep.org)
       <a href="https://speshni0k.github.io/Cosmic-Birthday/"><img src="assets/cosmic-birthday.png" alt="Cosmic Birthday home page" /></a>
     </td>
     <td valign="top">
-      <h3><a href="https://github.com/Speshni0k/Cosmic-Birthday">🌌 Cosmic Birthday</a></h3>
+      <h3><a href="https://github.com/Speshni0k/Cosmic-Birthday">Cosmic Birthday</a></h3>
       <p>See the space photo NASA published on your birthday and turn it into a card to download or share. No framework, just the browser.</p>
       <p><sub><code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>NASA APOD API</code></sub></p>
       <p><a href="https://speshni0k.github.io/Cosmic-Birthday/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Speshni0k/Cosmic-Birthday">Source</a></p>
@@ -102,7 +102,7 @@ Software Development, diploma — [IT-Step Academy](https://itstep.org)
       <a href="https://escape-room-1lzd.onrender.com"><img src="assets/escape-room.png" alt="Escape Room home page" /></a>
     </td>
     <td valign="top">
-      <h3><a href="https://github.com/Speshni0k/Escape-room">🔐 Escape Room</a></h3>
+      <h3><a href="https://github.com/Speshni0k/Escape-room">Escape Room</a></h3>
       <p>Online escape rooms built by players: upload a room picture, mark clues, locks, levers and hidden items on it, then race the clock and climb the leaderboard.</p>
       <p><sub><code>C#</code> <code>ASP.NET Core</code> <code>JavaScript</code> <code>Render</code></sub></p>
       <p><a href="https://escape-room-1lzd.onrender.com"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Speshni0k/Escape-room">Source</a></p>
@@ -113,7 +113,7 @@ Software Development, diploma — [IT-Step Academy](https://itstep.org)
       <a href="https://speshni0k.github.io/Figma-Landing-Page---Travel-Agency.-Animated-website-template/"><img src="assets/travel-landing.png" alt="Travel agency landing page" /></a>
     </td>
     <td valign="top">
-      <h3><a href="https://github.com/Speshni0k/Figma-Landing-Page---Travel-Agency.-Animated-website-template">✈️ Travel Agency Landing</a></h3>
+      <h3><a href="https://github.com/Speshni0k/Figma-Landing-Page---Travel-Agency.-Animated-website-template">Travel Agency Landing</a></h3>
       <p>Responsive animated landing page coded from a Figma design, with a working date picker, guest counter and two carousels.</p>
       <p><sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Anime.js</code> <code>Figma</code></sub></p>
       <p><a href="https://speshni0k.github.io/Figma-Landing-Page---Travel-Agency.-Animated-website-template/"><b>Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Speshni0k/Figma-Landing-Page---Travel-Agency.-Animated-website-template">Source</a></p>
